@@ -1,0 +1,42 @@
+# VFS Global Automation - Enhanced Requirements with Cloudflare Turnstile Support
+# Install with: pip install -r requirements.txt
+
+# Core Selenium and WebDriver
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+undetected-chromedriver>=3.5.0
+
+# HTTP Requests and API calls
+requests>=2.31.0
+aiohttp>=3.8.0
+
+# Telegram Bot Framework
+python-telegram-bot>=20.0
+
+# CAPTCHA and Turnstile Solving Services
+twocaptcha-python>=1.2.0
+
+# Image Processing for CAPTCHA solving
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Anti-Detection and Browser Automation
+fake-useragent>=1.4.0
+
+# Optional: Additional CAPTCHA services (uncomment if needed)
+# python-anticaptcha>=0.7.1
+# capsolver-python>=1.0.0
+
+# Data Processing and Utilities
+python-dateutil>=2.8.2
+
+# Logging and Configuration
+colorama>=0.4.6
+
+# Optional: Proxy Support (uncomment if using proxies)
+# requests[socks]>=2.31.0
+# PySocks>=1.7.1
+
+# Development and Testing (optional)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
